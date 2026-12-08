@@ -1,5 +1,5 @@
 {
- "version": "2026-11-26",
+ "version": "2026-12-08",
  "patch": "7.3d",
  "champions": [
   {
@@ -740,6 +740,15 @@
    ],
    "t": "tank",
    "d": "ap"
+  },
+  {
+   "n": "Rek'Sai",
+   "r": [
+    "Solo"
+   ],
+   "t": "fighter",
+   "d": "ad",
+   "auto": true
   },
   {
    "n": "Rell",
